@@ -39,3 +39,81 @@ customer.put("shippingAddress", shippingAddress);
 
 Map<String, Object> newCustomer = customer.create(customer, setup);
 ```
+
+***
+
+### Add credit card
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
+```java
+Map<String, Object> taxDocumentHolder = new HashMap<>();
+taxDocumentHolder.put("type", "CPF");
+taxDocumentHolder.put("number", "22288866644");
+
+Map<String, Object> phoneHolder = new HashMap<>();
+phoneHolder.put("countryCode", "55");
+phoneHolder.put("areaCode", "11");
+phoneHolder.put("number", "55552266");
+
+Map<String, Object> holder = new HashMap<>();
+holder.put("fullname", "Test Holder Moip");
+holder.put("birthdate", "1990-10-22");
+holder.put("taxDocument", taxDocumentHolder);
+holder.put("phone", phoneHolder);
+
+Map<String, Object> creditCard = new HashMap<>();
+creditCard.put("expirationMonth", "05");
+creditCard.put("expirationYear", "22");
+creditCard.put("number", "4012001037141112");
+creditCard.put("cvc", "123");
+creditCard.put("holder", holder);
+
+Map<String, Object> fundingInstrument = new HashMap<>();
+fundingInstrument.put("method", "CREDIT_CARD");
+fundingInstrument.put("creditCard", creditCard);
+
+Map<String, Object> newCreditCard = customer.addCreditCard(fundingInstrument, "customer_id", setup);
+```
+
+***
+
+### Delete customer's credit card
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
+```java
+Map<String, Object> deleteCreditCardResponse = customer.deleteCreditCard(ccId, setup);
+```
+
+***
+
+### Get customer
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
+```java
+Map<String, Object> responseGet = customer.get("customer_id", setup);
+```
+
+***
+
+### List customer
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
+```java
+Map<String, Object> listResponse = customer.list(setup);
+```
