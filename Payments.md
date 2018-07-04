@@ -24,8 +24,42 @@ The **payment** is a financial transaction that occurs between the _customer_ an
 | Basic Auth | ✅ |
 | OAuth | ✅ |
 
-#### Pay with credit card
-`TO DO`
+#### Pay with credit card ⚠️
+```java
+Map<String, Object> taxDocument = new HashMap<>();
+taxDocument.put("type", "CPF");
+taxDocument.put("number", "33333333333");
+
+Map<String, Object> phone = new HashMap<>();
+phone.put("countryCode", "55");
+phone.put("areaCode", "11");
+phone.put("number", "66778899");
+
+Map<String, Object> holder = new HashMap<>();
+holder.put("fullname", "Portador Teste Moip");
+holder.put("birthdate", "1988-12-30");
+holder.put("taxDocument", taxDocument);
+holder.put("phone", phone);
+
+Map<String, Object> creditCard = new HashMap<>();
+creditCard.put("number", 5555666677778884);
+creditCard.put("cvc", 123);
+creditCard.put("expirationMonth", 12);
+creditCard.put("expirationYear", 24);
+creditCard.put("store", false);
+creditCard.put("holder", holder);
+
+Map<String, Object> fundingInstrument = new HashMap<>();
+fundingInstrument.put("method", "CREDIT_CARD");
+fundingInstrument.put("creditCard", creditCard);
+
+Map<String, Object> payment = new HashMap<>();
+payment.put("installmentCount", 1);
+payment.put("statementDescriptor", "minhaLoja.com");
+payment.put("fundingInstrument", fundingInstrument);
+
+Map<String, Object> newPay = payment.pay(payment, "order_id", setup);
+```
 
 #### Pay with credit card hash
 The **Credit Card Hash** is...
