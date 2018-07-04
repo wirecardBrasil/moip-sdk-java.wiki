@@ -2,6 +2,16 @@
 Here, on Moip, the customer is a service user or a buyer of your business.
 
 ## Features
+<details>
+    <summary>Index</summary>
+
+* [Create customer](#create-customer)
+* [Add credit card](#add-credit-card)
+* [Delete customer's credit card](#delete-customers-credit-card)
+* [Get customer](#get-customer)
+* [List customer](#list-customer)
+</details>
+
 ### Create customer
 
 | Authorization | able |
