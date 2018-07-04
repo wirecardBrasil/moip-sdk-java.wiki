@@ -5,8 +5,16 @@ The **payment** is a financial transaction that occurs between the _customer_ an
 <details>
     <summary>Index</summary>
 
-* [](#)
-* [](#)
+* Create payment
+  * [Pay with credit card](#pay-with-credit-card)
+  * [Pay with credit card hash](#pay-with-credit-card-hash)
+  * [Pay with boleto](#pay-with-boleto)
+  * [Pay with online bank debit](#pay-with-online-bank-debit)
+* [Create pre-authorized payment](#create-pre-authorized-payment)
+* [Capture pre-authorized payment](#capture-pre-authorized-payment)
+* [Cancel pre-authorized payment](#cancel-pre-authorized-payment)
+* [Get payment](#get-payment)
+* [Authorize payment in Sandbox](#authorize-payment-in-sandbox)
 </details>
 
 ### Create payment
