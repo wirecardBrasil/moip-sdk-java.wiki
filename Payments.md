@@ -24,7 +24,8 @@ The **payment** is a financial transaction that occurs between the _customer_ an
 | Basic Auth | ✅ |
 | OAuth | ✅ |
 
-#### Pay with credit card ⚠️
+#### Pay with credit card
+⚠️ 🚩
 ```java
 Map<String, Object> taxDocument = new HashMap<>();
 taxDocument.put("type", "CPF");
