@@ -1,5 +1,5 @@
 ## Introduction
-Here, on Moip, the customer is a service user or a buyer of your business.
+Here, on Moip, the **customer** is a service user or a buyer of your business.
 
 ## Features
 <details>
@@ -9,7 +9,7 @@ Here, on Moip, the customer is a service user or a buyer of your business.
 * [Add credit card](#add-credit-card)
 * [Delete customer's credit card](#delete-customers-credit-card)
 * [Get customer](#get-customer)
-* [List customer](#list-customer)
+* [List customers](#list-customers)
 </details>
 
 ### Create customer
@@ -117,7 +117,7 @@ Map<String, Object> responseGet = customer.get("customer_id", setup);
 
 ***
 
-### List customer
+### List customers
 
 | Authorization | able |
 | :---: | :---: |
