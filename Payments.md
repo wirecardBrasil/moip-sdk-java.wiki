@@ -52,7 +52,7 @@ payment.put("installmentCount", 1);
 payment.put("statementDescriptor", "minhaLoja.com");
 payment.put("fundingInstrument", fundingInstrument);
 
-Map<String, Object> newPay = payment.pay(payment, "ORD-0SGQXTWI2KO0", setup);
+Map<String, Object> newPay = payment.pay(payment, "order_id", setup);
 ```
 
 #### Pay with boleto
@@ -76,7 +76,102 @@ payment.put("installmentCount", 1);
 payment.put("statementDescriptor", "minhaLoja.com");
 payment.put("fundingInstrument", fundingInstrument);
 
-Map<String, Object> newPay = payment.pay(payment, "ORD-0SGQXTWI2KO0", setup);
+Map<String, Object> newPay = payment.pay(payment, "order_id", setup);
 ```
 
 #### Pay with online bank debit
+```java
+Map<String, Object> onlineBankDebit = new HashMap<>();
+onlineBankDebit.put("bankNumber", 341);
+onlineBankDebit.put("expirationDate", "2017-11-22");
+
+Map<String, Object> fundingInstrument = new HashMap<>();
+fundingInstrument.put("method", "ONLINE_BANK_DEBIT");
+fundingInstrument.put("onlineBankDebit", onlineBankDebit);
+
+Map<String, Object> payment = new HashMap<>();
+payment.put("installmentCount", 1);
+payment.put("statementDescriptor", "minhaLoja.com");
+payment.put("fundingInstrument", fundingInstrument);
+
+Map<String, Object> newPay = payment.pay(payment, "order_id", setup);
+```
+
+***
+
+### Create pre-authorized payment
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
+```java
+Map<String, Object> onlineBankDebit = new HashMap<>();
+onlineBankDebit.put("bankNumber", 341);
+onlineBankDebit.put("expirationDate", "2017-11-22");
+
+Map<String, Object> fundingInstrument = new HashMap<>();
+fundingInstrument.put("method", "ONLINE_BANK_DEBIT");
+fundingInstrument.put("onlineBankDebit", onlineBankDebit);
+
+Map<String, Object> payment = new HashMap<>();
+payment.put("installmentCount", 1);
+payment.put("statementDescriptor", "minhaLoja.com");
+payment.put("delayCapture", true);
+payment.put("fundingInstrument", fundingInstrument);
+
+Map<String, Object> newPreAuthorizedPayment = payment.pay(payment, "order_id", setup);
+```
+
+***
+
+### Capture pre-authorized payment
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
+```java
+Map<String, Object> newConvertion = payment.capturePreAuthorized("pre_authorized_payment_id", setup);
+```
+
+***
+
+### Cancel pre-authorized payment
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
+```java
+Map<String, Object> newCancel = payment.cancelPreAuthorized("pre_authorized_payment_id", setup);
+```
+
+***
+
+### Get payment
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
+```java
+Map<String, Object> getResponse = payment.get("payment_id", setup);
+```
+
+***
+
+### Authorize payment in Sandbox
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
+```java
+Map<String, Object> newAuthorize = payment.authorize("payment_id", 9500, setup);
+```
