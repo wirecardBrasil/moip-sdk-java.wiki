@@ -27,15 +27,21 @@ body.put("media", "WEBHOOK");
 Map<String, Object> newPreference = notificationPreference.create(body, setup);
 ```
 
+***
+
 #### Get notification preference
 ```java
 Map<String, Object> getResponse = notificationPreference.get("notification_preference_id", setup);
 ```
 
+***
+
 #### List notification preferences
 ```java
 List<Map<String, Object>> listResponse = notificationPreference.list(setup);
 ```
+
+***
 
 #### Remove notification preference
 ```java
@@ -56,6 +62,8 @@ Map<String, Object> response = notificationPreference.remove("notification_prefe
 ```java
 Map<String, Object> response = webhook.get("resource_id", setup);
 ```
+
+***
 
 #### List webhooks
 ```java
