@@ -1,15 +1,15 @@
 ## Introduction
-Do you want to know what's happening with your business and be notified when an order is created, when a payment is authorized or canceled or when other things happen in your account? So, this page may help you! 🙌
+Do you want to know what's happening with your business and be notified when an order is created, when a payment is authorized or canceled or when other things happen in your account? So, this page may help you! 🙌📢
 
 ## Notification Preference
 ### Features
 <details>
     <summary>Index</summary>
 
-* [](#)
-* [](#)
-* [](#)
-* [](#)
+* [Create notification preference](#create-notification-preference)
+* [Get notification preference](#get-notification-preference)
+* [List notification preferences](#list-notification-preferences)
+* [Remove notification preference](#remove-notification-preference)
 </details>
 
 #### Create notification preference
@@ -47,8 +47,8 @@ Map<String, Object> response = notificationPreference.remove("notification_prefe
 <details>
     <summary>Index</summary>
 
-* [](#)
-* [](#)
+* [Get webhook](#get-webhook)
+* [List webhooks](#list-webhooks)
 </details>
 
 #### Get webhook
@@ -58,3 +58,6 @@ Map<String, Object> response = webhook.get("resource_id", setup);
 ```
 
 #### List webhooks
+```java
+Map<String, Object> response = webhook.list(setup);
+```
