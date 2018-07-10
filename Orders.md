@@ -42,6 +42,7 @@ product2.put("price", 2450000000);
 
 List items = new ArrayList();
 items.add(product1);
+items.add(product2);
 
 Map<String, Object> customer = new HashMap<>();
 customer.put("id", "CUS-XXOBPZ80QLYP");
