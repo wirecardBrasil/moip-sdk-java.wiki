@@ -2,6 +2,9 @@
 Do you want to know what's happening with your business and be notified when an order is created, when a payment is authorized or canceled or when other things happen in your account? So, this page may help you! 🙌📢
 
 ## Notification Preference
+### Dependencies
+`TO DO`
+
 ### Features
 <details>
     <summary>Index</summary>
@@ -24,31 +27,34 @@ body.put("events", events);
 body.put("target", "https://my.site.com/test/receive_notifications");
 body.put("media", "WEBHOOK");
 
-Map<String, Object> newPreference = notificationPreference.create(body, setup);
+Map<String, Object> newPreference = Moip.API.notificationPreferences().create(body, setup);
 ```
 
 ***
 
 #### Get notification preference
 ```java
-Map<String, Object> getResponse = notificationPreference.get("notification_preference_id", setup);
+Map<String, Object> getResponse = Moip.API.notificationPreferences().get("notification_preference_id", setup);
 ```
 
 ***
 
 #### List notification preferences
 ```java
-List<Map<String, Object>> listResponse = notificationPreference.list(setup);
+List<Map<String, Object>> listResponse = Moip.API.notificationPreferences().list(setup);
 ```
 
 ***
 
 #### Remove notification preference
 ```java
-Map<String, Object> response = notificationPreference.remove("notification_preference_id", setup);
+Map<String, Object> response = Moip.API.notificationPreferences().remove("notification_preference_id", setup);
 ```
 
 ## Webhooks
+### Dependencies
+`TO DO`
+
 ### Features
 <details>
     <summary>Index</summary>
@@ -60,12 +66,12 @@ Map<String, Object> response = notificationPreference.remove("notification_prefe
 #### Get webhook
 > You should send the ID of the resource that you want to check (order, payment, refund, etc).
 ```java
-Map<String, Object> response = webhook.get("resource_id", setup);
+Map<String, Object> response = Moip.API.webhooks().get("resource_id", setup);
 ```
 
 ***
 
 #### List webhooks
 ```java
-Map<String, Object> response = webhook.list(setup);
+Map<String, Object> response = Moip.API.webhooks().list(setup);
 ```
