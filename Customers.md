@@ -47,7 +47,7 @@ customer.put("taxDocument", taxDocument);
 customer.put("phone", phone);
 customer.put("shippingAddress", shippingAddress);
 
-Map<String, Object> newCustomer = customer.create(customer, setup);
+Map<String, Object> newCustomer = Moip.API.customers().create(customer, setup);
 ```
 
 ***
@@ -86,7 +86,7 @@ Map<String, Object> fundingInstrument = new HashMap<>();
 fundingInstrument.put("method", "CREDIT_CARD");
 fundingInstrument.put("creditCard", creditCard);
 
-Map<String, Object> newCreditCard = customer.addCreditCard(fundingInstrument, "customer_id", setup);
+Map<String, Object> newCreditCard = Moip.API.customers().addCreditCard(fundingInstrument, "customer_id", setup);
 ```
 
 ***
@@ -99,7 +99,7 @@ Map<String, Object> newCreditCard = customer.addCreditCard(fundingInstrument, "c
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> deleteCreditCardResponse = customer.deleteCreditCard(ccId, setup);
+Map<String, Object> deleteCreditCardResponse = Moip.API.customers().deleteCreditCard(ccId, setup);
 ```
 
 ***
@@ -112,7 +112,7 @@ Map<String, Object> deleteCreditCardResponse = customer.deleteCreditCard(ccId, s
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> responseGet = customer.get("customer_id", setup);
+Map<String, Object> responseGet = Moip.API.customers().get("customer_id", setup);
 ```
 
 ***
@@ -125,5 +125,5 @@ Map<String, Object> responseGet = customer.get("customer_id", setup);
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> listResponse = customer.list(setup);
+Map<String, Object> listResponse = Moip.API.customers().list(setup);
 ```
