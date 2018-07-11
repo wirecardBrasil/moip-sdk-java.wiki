@@ -5,6 +5,9 @@ But relax... It will not hurt, I promise!
 
 We know, when its happening is very bad. But don't worry, we have a excellent risk analysis team, and we work hard to give you all security that you need to be happy and worry only about your business. 🤑🎉
 
+## Dependencies
+`TO DO`
+
 ## Features
 <details>
     <summary>Index</summary>
@@ -60,7 +63,7 @@ refundingInstrument.put("bankAccount", bankAccount);
 Map<String, Object> refundBankAccount = new HashMap<>();
 refundBankAccount.put("refundingInstrument", refundingInstrument);
 
-Map<String, Object> newRefund = refund.refundPayment(refundBankAccount, "payment_id", setup);
+Map<String, Object> newRefund = Moip.API.refunds().refundPayment(refundBankAccount, "payment_id", setup);
 ```
 
 #### Refund to Moip account
@@ -76,7 +79,7 @@ Map<String, Object> refundMoipAccount = new HashMap<>();
 refundMoipAccount.put("amount", "500");
 refundMoipAccount.put("refundingInstrument", refundingInstrument);
 
-Map<String, Object> newRefund = refund.refundPayment(refundMoipAccount, "payment_id", setup);
+Map<String, Object> newRefund = Moip.API.refunds().refundPayment(refundMoipAccount, "payment_id", setup);
 ```
 
 ***
@@ -90,7 +93,7 @@ Map<String, Object> newRefund = refund.refundPayment(refundMoipAccount, "payment
 
 #### Refund to credit card
 ```java
-Map<String, Object> newRefund = refund.refundOrder("order_id", setup);
+Map<String, Object> newRefund = Moip.API.refunds().refundOrder("order_id", setup);
 ```
 
 #### Refund to bank account
@@ -119,7 +122,7 @@ refundingInstrument.put("bankAccount", bankAccount);
 Map<String, Object> refundBankAccount = new HashMap<>();
 refundBankAccount.put("refundingInstrument", refundingInstrument);
 
-Map<String, Object> newRefund = refund.refundOrder(refundBankAccount, "order_id", setup);
+Map<String, Object> newRefund = Moip.API.refunds().refundOrder(refundBankAccount, "order_id", setup);
 ```
 
 #### Refund to Moip account
@@ -135,7 +138,7 @@ Map<String, Object> refundMoipAccount = new HashMap<>();
 refundMoipAccount.put("amount", "500");
 refundMoipAccount.put("refundingInstrument", refundingInstrument);
 
-Map<String, Object> newRefund = refund.refundOrder(refundMoipAccount, "order_id", setup);
+Map<String, Object> newRefund = Moip.API.refunds().refundOrder(refundMoipAccount, "order_id", setup);
 ```
 
 ***
@@ -148,7 +151,7 @@ Map<String, Object> newRefund = refund.refundOrder(refundMoipAccount, "order_id"
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> getResponse = refund.get("refund_id", setup);
+Map<String, Object> getResponse = Moip.API.refunds().get("refund_id", setup);
 ```
 
 ***
@@ -161,7 +164,7 @@ Map<String, Object> getResponse = refund.get("refund_id", setup);
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> listPaymentRefundResponse = refund.listPaymentRefunds("payment_id", setup);
+Map<String, Object> listPaymentRefundResponse = Moip.API.refunds().listPaymentRefunds("payment_id", setup);
 ```
 
 ***
@@ -174,5 +177,5 @@ Map<String, Object> listPaymentRefundResponse = refund.listPaymentRefunds("payme
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> listOrderRefundsResponse = refund.listOrderRefunds("order_id", setup);
+Map<String, Object> listOrderRefundsResponse = Moip.API.refunds().listOrderRefunds("order_id", setup);
 ```
