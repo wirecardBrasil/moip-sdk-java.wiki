@@ -1,6 +1,9 @@
 ## Introduction
 The **order** is the shop cart representation.
 
+## Dependencies
+`TO DO`
+
 ## Features
 <details>
     <summary>Index</summary>
@@ -53,7 +56,7 @@ order.put("amount", amount);
 order.put("items", items);
 order.put("customer", customer);
 
-Map<String, Object> responseCreation = order.create(order, setup);
+Map<String, Object> responseCreation = Moip.API.orders().create(order, setup);
 ```
 
 ***
@@ -66,7 +69,7 @@ Map<String, Object> responseCreation = order.create(order, setup);
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> responseGet = order.get("order_id", setup);
+Map<String, Object> responseGet = Moip.API.orders().get("order_id", setup);
 ```
 
 ***
@@ -79,7 +82,7 @@ Map<String, Object> responseGet = order.get("order_id", setup);
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> responseList = order.list(setup);
+Map<String, Object> responseList = Moip.API.orders().list(setup);
 ```
 
 ***
@@ -92,5 +95,5 @@ Map<String, Object> responseList = order.list(setup);
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> responseListOrderPayments = order.listOrderPayments("order_id", setup);
+Map<String, Object> responseListOrderPayments = Moip.API.orders().listOrderPayments("order_id", setup);
 ```
