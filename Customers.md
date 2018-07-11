@@ -1,6 +1,9 @@
 ## Introduction
 Here, on Moip, the **customer** is a service user or a buyer of your business.
 
+## Dependencies
+`TO DO`
+
 ## Features
 <details>
     <summary>Index</summary>
