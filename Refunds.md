@@ -34,7 +34,7 @@ We know, when its happening is very bad. But don't worry, we have a excellent ri
 
 #### Refund to credit card
 ```java
-Map<String, Object> newRefund = refund.refundPayment("payment_id", setup);
+Map<String, Object> newRefund = Moip.API.refunds().refundPayment("payment_id", setup);
 ```
 
 #### Refund to bank account
