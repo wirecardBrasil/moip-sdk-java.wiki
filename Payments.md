@@ -1,6 +1,9 @@
 ## Introduction
 The **payment** is a financial transaction that occurs between the _customer_ and the _receiver_ (it means, probably you).
 
+## Dependencies
+`TO DO`
+
 ## Features
 <details>
     <summary>Index</summary>
@@ -59,7 +62,7 @@ payment.put("installmentCount", 1);
 payment.put("statementDescriptor", "minhaLoja.com");
 payment.put("fundingInstrument", fundingInstrument);
 
-Map<String, Object> newPay = payment.pay(payment, "order_id", setup);
+Map<String, Object> newPay = Moip.API.payments().pay(payment, "order_id", setup);
 ```
 
 #### Pay with credit card hash
@@ -95,7 +98,7 @@ payment.put("installmentCount", 1);
 payment.put("statementDescriptor", "minhaLoja.com");
 payment.put("fundingInstrument", fundingInstrument);
 
-Map<String, Object> newPay = payment.pay(payment, "order_id", setup);
+Map<String, Object> newPay = Moip.API.payments().pay(payment, "order_id", setup);
 ```
 
 #### Pay with boleto
@@ -119,7 +122,7 @@ payment.put("installmentCount", 1);
 payment.put("statementDescriptor", "minhaLoja.com");
 payment.put("fundingInstrument", fundingInstrument);
 
-Map<String, Object> newPay = payment.pay(payment, "order_id", setup);
+Map<String, Object> newPay = Moip.API.payments().pay(payment, "order_id", setup);
 ```
 
 #### Pay with online bank debit
@@ -137,7 +140,7 @@ payment.put("installmentCount", 1);
 payment.put("statementDescriptor", "minhaLoja.com");
 payment.put("fundingInstrument", fundingInstrument);
 
-Map<String, Object> newPay = payment.pay(payment, "order_id", setup);
+Map<String, Object> newPay = Moip.API.payments().pay(payment, "order_id", setup);
 ```
 
 ***
@@ -164,7 +167,7 @@ payment.put("statementDescriptor", "minhaLoja.com");
 payment.put("delayCapture", true);
 payment.put("fundingInstrument", fundingInstrument);
 
-Map<String, Object> newPreAuthorizedPayment = payment.pay(payment, "order_id", setup);
+Map<String, Object> newPreAuthorizedPayment = Moip.API.payments().pay(payment, "order_id", setup);
 ```
 
 ***
@@ -177,7 +180,7 @@ Map<String, Object> newPreAuthorizedPayment = payment.pay(payment, "order_id", s
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> newConvertion = payment.capturePreAuthorized("pre_authorized_payment_id", setup);
+Map<String, Object> newConvertion = Moip.API.payments().capturePreAuthorized("pre_authorized_payment_id", setup);
 ```
 
 ***
@@ -190,7 +193,7 @@ Map<String, Object> newConvertion = payment.capturePreAuthorized("pre_authorized
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> newCancel = payment.cancelPreAuthorized("pre_authorized_payment_id", setup);
+Map<String, Object> newCancel = Moip.API.payments().cancelPreAuthorized("pre_authorized_payment_id", setup);
 ```
 
 ***
@@ -203,7 +206,7 @@ Map<String, Object> newCancel = payment.cancelPreAuthorized("pre_authorized_paym
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> getResponse = payment.get("payment_id", setup);
+Map<String, Object> getResponse = Moip.API.payments().get("payment_id", setup);
 ```
 
 ***
@@ -216,5 +219,5 @@ Map<String, Object> getResponse = payment.get("payment_id", setup);
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> newAuthorize = payment.authorize("payment_id", 9500, setup);
+Map<String, Object> newAuthorize = Moip.API.payments().authorize("payment_id", 9500, setup);
 ```
