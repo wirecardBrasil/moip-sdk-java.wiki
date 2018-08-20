@@ -22,7 +22,7 @@
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> hasAccount = Moip.API.accounts().checkExistence(_"ARGUMENT"_, setup);
+Map<String, Object> hasAccount = Moip.API.accounts().checkExistence("ARGUMENT", setup);
 ```
 > The search argument can be a tax document number (with punctuation) or an e-mail.
 
