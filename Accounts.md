@@ -10,7 +10,8 @@
     <summary>Index</summary>
 
 * [Check account existence](#check-account-existence)
-* [](#)
+* [Create account](#create-account)
+  * [Classical account](#classical-account)
 * [](#)
 * [](#)
 </details>
@@ -58,7 +59,7 @@ identityDocument.put("issueDate", "2010-01-01");
 Map<String, Object> phone = new HashMap<>();
 phone.put("countryCode", "55");
 phone.put("areaCode", "11");
-phone.put("number", "4321-5678");
+phone.put("number", "43215678");
 
 Map<String, Object> address = new HashMap<>();
 address.put("street", "Av. Brigadeiro Faria Lima");
@@ -84,4 +85,40 @@ body.put("person", person);
 body.put("type", "MERCHANT");
 
 Map<String, Object> hasAccount = Moip.API.accounts().create(body, setup);
+```
+
+#### Company account
+To create a company account you have to create the same structure of the previous example and add the fallow object in the request body.
+```java
+Map<String, Object> taxDocument = new HashMap<>();
+taxDocument.put("type", "CNPJ");
+taxDocument.put("number", "25.789.340/0001-74");
+
+Map<String, Object> mainActivity = new HashMap<>();
+mainActivity.put("cnae", "82.91-1/00");
+mainActivity.put("description", "Description of main activity");
+
+Map<String, Object> phone = new HashMap<>();
+phone.put("countryCode", "55");
+phone.put("areaCode", "11");
+phone.put("number", "56784321");
+
+Map<String, Object> address = new HashMap<>();
+address.put("street", "");
+address.put("streetNumber", "");
+address.put("complement", "");
+address.put("district", "");
+address.put("city", "");
+address.put("state", "");
+address.put("country", "");
+address.put("zipCode", "");
+
+Map<String, Object> company = new HashMap<>();
+company.put("name", "Name INC.");
+company.put("businessName", "Business Name");
+company.put("openingDate", "2018-08-21");
+company.put("taxDocument", taxDocument);
+company.put("mainActivity", mainActivity);
+company.put("phone", phone);
+company.put("address", address);
 ```
