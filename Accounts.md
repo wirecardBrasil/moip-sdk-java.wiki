@@ -88,7 +88,7 @@ Map<String, Object> hasAccount = Moip.API.accounts().create(body, setup);
 ```
 
 #### Company account
-To create a company account you have to create the same structure of the previous example and add the fallow objects in the request body.
+To create a company account you have to create the same structure of the previous example and add the **company** object in the request body.
 ```java
 Map<String, Object> taxDocument = new HashMap<>();
 taxDocument.put("type", "CNPJ");
