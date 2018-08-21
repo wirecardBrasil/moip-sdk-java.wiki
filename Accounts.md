@@ -104,14 +104,14 @@ phone.put("areaCode", "11");
 phone.put("number", "56784321");
 
 Map<String, Object> address = new HashMap<>();
-address.put("street", "");
-address.put("streetNumber", "");
-address.put("complement", "");
-address.put("district", "");
-address.put("city", "");
-address.put("state", "");
-address.put("country", "");
-address.put("zipCode", "");
+address.put("street", "Av. Company");
+address.put("streetNumber", "123");
+address.put("complement", "Address complement");
+address.put("district", "The District");
+address.put("city", "New City");
+address.put("state", "SP");
+address.put("country", "BRA");
+address.put("zipCode", "43210-01");
 
 Map<String, Object> company = new HashMap<>();
 company.put("name", "Name INC.");
