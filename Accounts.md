@@ -146,3 +146,16 @@ Map<String, Object> body = payloadFactory(
 
 Map<String, Object> hasAccount = Moip.API.accounts().create(body, setup);
 ```
+
+To create a transparent Moip account, just add an extra attribute `transparentAccount` like this:
+```java
+Map<String, Object> body = payloadFactory(
+    value("email", email),
+    value("person", person),
+    value("company", company),
+    value("type", "MERCHANT"),
+    value("transparentAccount", true)
+);
+
+Map<String, Object> hasAccount = Moip.API.accounts().create(body, setup);
+```
