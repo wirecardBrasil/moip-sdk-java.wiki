@@ -7,3 +7,8 @@
     - [Notifications & Webhooks](https://github.com/moip/moip-sdk-java/wiki/Notifications)
     - [Multiorders](https://github.com/moip/moip-sdk-java/wiki/Multiorders)
     - [Multipayments](https://github.com/moip/moip-sdk-java/wiki/Multipayments)
+    - [Bank Accounts](https://github.com/moip/moip-sdk-java/wiki/Bank-Accounts) 
+    - Balances
+    - Entries
+    - Transfers
+    - Reconciliations
