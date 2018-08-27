@@ -43,46 +43,53 @@ Map<String, Object> hasAccount = Moip.API.accounts().checkExistence("email=name.
 
 #### Classical account
 ```java
-Map<String, Object> email = new HashMap<>();
-email.put("address", "me@email.com");
+Map<String, Object> email = payloadFactory(
+    value("address", "me@email.com")
+);
 
-Map<String, Object> taxDocument = new HashMap<>();
-taxDocument.put("type", "CPF");
-taxDocument.put("number", "123.456.789-00");
+Map<String, Object> taxDocument = payloadFactory(
+    value("type", "CPF"),
+    value("number", "123.456.789-00")
+);
 
-Map<String, Object> identityDocument = new HashMap<>();
-identityDocument.put("type", "RG");
-identityDocument.put("number", "434322344");
-identityDocument.put("issuer", "SSP");
-identityDocument.put("issueDate", "2010-01-01");
+Map<String, Object> identityDocument = payloadFactory(
+    value("type", "RG"),
+    value("number", "434322344"),
+    value("issuer", "SSP"),
+    value("issueDate", "2010-01-01")
+);
 
-Map<String, Object> phone = new HashMap<>();
-phone.put("countryCode", "55");
-phone.put("areaCode", "11");
-phone.put("number", "43215678");
+Map<String, Object> phone = payloadFactory(
+    value("countryCode", "55"),
+    value("areaCode", "11"),
+    value("number", "43215678")
+);
 
-Map<String, Object> address = new HashMap<>();
-address.put("street", "Av. Brigadeiro Faria Lima");
-address.put("streetNumber", "2927");
-address.put("district", "Itaim Bibi");
-address.put("city", "São Paulo");
-address.put("state", "SP"); // UF
-address.put("country", "BRA");
-address.put("zipCode", "01234-000");
+Map<String, Object> address = payloadFactory(
+    value("street", "Av. Brigadeiro Faria Lima"),
+    value("streetNumber", "2927"),
+    value("district", "Itaim Bibi"),
+    value("city", "São Paulo"),
+    value("state", "SP"), // UF
+    value("country", "BRA"),
+    value("zipCode", "01234-000")
+);
 
-Map<String, Object> person = new HashMap<>();
-person.put("name", "Name");
-person.put("lastName", "Last Name");
-person.put("taxDocument", taxDocument);
-person.put("identityDocument", identityDocument);
-person.put("birthDate", "2000-01-01");
-person.put("phone", phone);
-person.put("address", address);
+Map<String, Object> person = payloadFactory(
+    value("name", "Name"),
+    value("lastName", "Last Name"),
+    value("taxDocument", taxDocument),
+    value("identityDocument", identityDocument),
+    value("birthDate", "2000-01-01"),
+    value("phone", phone),
+    value("address", address)
+);
 
-Map<String, Object> body = new HashMap<>();
-body.put("email", email);
-body.put("person", person);
-body.put("type", "MERCHANT");
+Map<String, Object> body = payloadFactory(
+    value("email", email),
+    value("person", person),
+    value("type", "MERCHANT")
+);
 
 Map<String, Object> hasAccount = Moip.API.accounts().create(body, setup);
 ```
