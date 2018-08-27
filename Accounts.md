@@ -13,7 +13,7 @@
 * [Create account](#create-account)
   * [Classical account](#classical-account)
   * [Classical account](#transparent-account)
-* [Get account](#)
+* [Get account](#get-account)
 </details>
 
 ### Check account existence
