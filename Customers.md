@@ -23,32 +23,36 @@ Here, on Moip, the **customer** is a service user or a buyer of your business.
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> taxDocument = new HashMap<>();
-taxDocument.put("type", "CPF");
-taxDocument.put("number", "10013390023");
+Map<String, Object> taxDocument = payloadFactory(
+    value("type", "CPF"),
+    value("number", "10013390023")
+);
 
-Map<String, Object> phone = new HashMap<>();
-phone.put("countryCode", "55");
-phone.put("areaCode", "11");
-phone.put("number", "22226842");
+Map<String, Object> phone = payloadFactory(
+    value("countryCode", "55"),
+    value("areaCode", "11"),
+    value("number", "22226842")
+);
 
-Map<String, Object> shippingAddress = new HashMap<>();
-shippingAddress.put("city", "Sao Paulo");
-shippingAddress.put("district", "Itaim BiBi");
-shippingAddress.put("street", "Av. Brigadeiro Faria Lima");
-shippingAddress.put("streetNumber", "3064");
-shippingAddress.put("state", "SP");
-shippingAddress.put("country", "BRA");
-shippingAddress.put("zipCode", "01451001");
+Map<String, Object> shippingAddress = payloadFactory(
+    value("city", "Sao Paulo"),
+    value("district", "Itaim BiBi"),
+    value("street", "Av. Brigadeiro Faria Lima"),
+    value("streetNumber", "3064"),
+    value("state", "SP"),
+    value("country", "BRA"),
+    value("zipCode", "01451001")
+);
 
-Map<String, Object> customer = new HashMap<>();
-customer.put("ownId", "customer_own_id");
-customer.put("fullname", "Customer Full Name");
-customer.put("email", "customer@mail.com");
-customer.put("birthDate", "1980-5-10");
-customer.put("taxDocument", taxDocument);
-customer.put("phone", phone);
-customer.put("shippingAddress", shippingAddress);
+Map<String, Object> customer = payloadFactory(
+    value("ownId", "customer_own_id"),
+    value("fullname", "Customer Full Name"),
+    value("email", "customer@mail.com"),
+    value("birthDate", "1980-5-10"),
+    value("taxDocument", taxDocument),
+    value("phone", phone),
+    value("shippingAddress", shippingAddress)
+);
 
 Map<String, Object> newCustomer = Moip.API.customers().create(customer, setup);
 ```
@@ -63,31 +67,36 @@ Map<String, Object> newCustomer = Moip.API.customers().create(customer, setup);
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> taxDocumentHolder = new HashMap<>();
-taxDocumentHolder.put("type", "CPF");
-taxDocumentHolder.put("number", "22288866644");
+Map<String, Object> taxDocumentHolder = payloadFactory(
+    value("type", "CPF"),
+    value("number", "22288866644")
+);
 
-Map<String, Object> phoneHolder = new HashMap<>();
-phoneHolder.put("countryCode", "55");
-phoneHolder.put("areaCode", "11");
-phoneHolder.put("number", "55552266");
+Map<String, Object> phoneHolder = payloadFactory(
+    value("countryCode", "55"),
+    value("areaCode", "11"),
+    value("number", "55552266")
+);
 
-Map<String, Object> holder = new HashMap<>();
-holder.put("fullname", "Test Holder Moip");
-holder.put("birthdate", "1990-10-22");
-holder.put("taxDocument", taxDocumentHolder);
-holder.put("phone", phoneHolder);
+Map<String, Object> holder = payloadFactory(
+    value("fullname", "Test Holder Moip"),
+    value("birthdate", "1990-10-22"),
+    value("taxDocument", taxDocumentHolder),
+    value("phone", phoneHolder)
+);
 
-Map<String, Object> creditCard = new HashMap<>();
-creditCard.put("expirationMonth", "05");
-creditCard.put("expirationYear", "22");
-creditCard.put("number", "4012001037141112");
-creditCard.put("cvc", "123");
-creditCard.put("holder", holder);
+Map<String, Object> creditCard = payloadFactory(
+    value("expirationMonth", "05"),
+    value("expirationYear", "22"),
+    value("number", "4012001037141112"),
+    value("cvc", "123"),
+    value("holder", holder)
+);
 
-Map<String, Object> fundingInstrument = new HashMap<>();
-fundingInstrument.put("method", "CREDIT_CARD");
-fundingInstrument.put("creditCard", creditCard);
+Map<String, Object> fundingInstrument = payloadFactory(
+    value("method", "CREDIT_CARD"),
+    value("creditCard", creditCard)
+);
 
 Map<String, Object> newCreditCard = Moip.API.customers().addCreditCard(fundingInstrument, "customer_id", setup);
 ```
