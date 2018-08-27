@@ -12,8 +12,8 @@
 * [Check account existence](#check-account-existence)
 * [Create account](#create-account)
   * [Classical account](#classical-account)
-* [](#)
-* [](#)
+  * [Classical account](#transparent-account)
+* [Get account](#)
 </details>
 
 ### Check account existence
