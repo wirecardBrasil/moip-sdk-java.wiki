@@ -1,9 +1,5 @@
 ## Introduction
-That is the scariest topic for the seller. 😨
-
-But relax... It will not hurt, I promise!
-
-We know, when its happening is very bad. But don't worry, we have a excellent risk analysis team, and we work hard to give you all security that you need to be happy and worry only about your business. 🤑🎉
+`TO DO`
 
 ## Dependencies
 `TO DO`
@@ -39,45 +35,53 @@ Map<String, Object> newRefund = Moip.API.refunds().refundPayment("payment_id", s
 
 #### Refund to bank account
 ```java
-Map<String, Object> taxDocument = new HashMap<>();
-taxDocument.put("type", "CPF");
-taxDocument.put("number", "57390209674");
+Map<String, Object> taxDocument = payloadFactory(
+    value("type", "CPF"),
+    value("number", "57390209674")
+);
 
-Map<String, Object> holder = new HashMap<>();
-holder.put("fullname", "Jose Silva");
-holder.put("taxDocument", taxDocument);
+Map<String, Object> holder = payloadFactory(
+    value("fullname", "Jose Silva"),
+    value("taxDocument", taxDocument)
+);
 
-Map<String, Object> bankAccount = new HashMap<>();
-bankAccount.put("type", "CHECKING");
-bankAccount.put("bankNumber", "001");
-bankAccount.put("agencyNumber", 4444444);
-bankAccount.put("agencyCheckNumber", 2);
-bankAccount.put("accountNumber", 1234);
-bankAccount.put("accountCheckNumber", 1);
-bankAccount.put("holder", holder);
+Map<String, Object> bankAccount = payloadFactory(
+    value("type", "CHECKING"),
+    value("bankNumber", "001"),
+    value("agencyNumber", 4444444),
+    value("agencyCheckNumber", 2),
+    value("accountNumber", 1234),
+    value("accountCheckNumber", 1),
+    value("holder", holder)
+);
 
-Map<String, Object> refundingInstrument = new HashMap<>();
-refundingInstrument.put("method", "BANK_ACCOUNT");
-refundingInstrument.put("bankAccount", bankAccount);
+Map<String, Object> refundingInstrument = payloadFactory(
+    value("method", "BANK_ACCOUNT"),
+    value("bankAccount", bankAccount)
+);
 
-Map<String, Object> refundBankAccount = new HashMap<>();
-refundBankAccount.put("refundingInstrument", refundingInstrument);
+Map<String, Object> refundBankAccount = payloadFactory(
+    value("refundingInstrument", refundingInstrument)
+);
 
 Map<String, Object> newRefund = Moip.API.refunds().refundPayment(refundBankAccount, "payment_id", setup);
 ```
 
 #### Refund to Moip account
 ```java
-Map<String, Object> moipAccount = new HashMap<>();
-moipAccount.put("id", "moip_account_id");
+Map<String, Object> moipAccount = payloadFactory(
+    value("id", "moip_account_id")
+);
 
-Map<String, Object> refundingInstrument = new HashMap<>();
-refundingInstrument.put("method", "MOIP_ACCOUNT");
-refundingInstrument.put("moipAccount", moipAccount);
+Map<String, Object> refundingInstrument = payloadFactory(
+    value("method", "MOIP_ACCOUNT"),
+    value("moipAccount", moipAccount)
+);
 
-Map<String, Object> refundMoipAccount = new HashMap<>();
-refundMoipAccount.put("amount", "500");
-refundMoipAccount.put("refundingInstrument", refundingInstrument);
+Map<String, Object> refundMoipAccount = payloadFactory(
+    value("amount", "500"),
+    value("refundingInstrument", refundingInstrument)
+);
 
 Map<String, Object> newRefund = Moip.API.refunds().refundPayment(refundMoipAccount, "payment_id", setup);
 ```
@@ -98,45 +102,53 @@ Map<String, Object> newRefund = Moip.API.refunds().refundOrder("order_id", setup
 
 #### Refund to bank account
 ```java
-Map<String, Object> taxDocument = new HashMap<>();
-taxDocument.put("type", "CPF");
-taxDocument.put("number", "57390209674");
+Map<String, Object> taxDocument = payloadFactory(
+    value("type", "CPF"),
+    value("number", "57390209674")
+);
 
-Map<String, Object> holder = new HashMap<>();
-holder.put("fullname", "Jose Silva");
-holder.put("taxDocument", taxDocument);
+Map<String, Object> holder = payloadFactory(
+    value("fullname", "Jose Silva"),
+    value("taxDocument", taxDocument)
+);
 
-Map<String, Object> bankAccount = new HashMap<>();
-bankAccount.put("type", "CHECKING");
-bankAccount.put("bankNumber", "001");
-bankAccount.put("agencyNumber", 4444444);
-bankAccount.put("agencyCheckNumber", 2);
-bankAccount.put("accountNumber", 1234);
-bankAccount.put("accountCheckNumber", 1);
-bankAccount.put("holder", holder);
+Map<String, Object> bankAccount = payloadFactory(
+    value("type", "CHECKING"),
+    value("bankNumber", "001"),
+    value("agencyNumber", 4444444),
+    value("agencyCheckNumber", 2),
+    value("accountNumber", 1234),
+    value("accountCheckNumber", 1),
+    value("holder", holder)
+);
 
-Map<String, Object> refundingInstrument = new HashMap<>();
-refundingInstrument.put("method", "BANK_ACCOUNT");
-refundingInstrument.put("bankAccount", bankAccount);
+Map<String, Object> refundingInstrument = payloadFactory(
+    value("method", "BANK_ACCOUNT"),
+    value("bankAccount", bankAccount)
+);
 
-Map<String, Object> refundBankAccount = new HashMap<>();
-refundBankAccount.put("refundingInstrument", refundingInstrument);
+Map<String, Object> refundBankAccount = payloadFactory(
+    value("refundingInstrument", refundingInstrument)
+);
 
 Map<String, Object> newRefund = Moip.API.refunds().refundOrder(refundBankAccount, "order_id", setup);
 ```
 
 #### Refund to Moip account
 ```java
-Map<String, Object> moipAccount = new HashMap<>();
-moipAccount.put("id", "moip_account_id");
+Map<String, Object> moipAccount = payloadFactory(
+    value("id", "moip_account_id")
+);
 
-Map<String, Object> refundingInstrument = new HashMap<>();
-refundingInstrument.put("method", "MOIP_ACCOUNT");
-refundingInstrument.put("moipAccount", moipAccount);
+Map<String, Object> refundingInstrument = payloadFactory(
+    value("method", "MOIP_ACCOUNT"),
+    value("moipAccount", moipAccount)
+);
 
-Map<String, Object> refundMoipAccount = new HashMap<>();
-refundMoipAccount.put("amount", "500");
-refundMoipAccount.put("refundingInstrument", refundingInstrument);
+Map<String, Object> refundMoipAccount = payloadFactory(
+    value("amount", "500"),
+    value("refundingInstrument", refundingInstrument)
+);
 
 Map<String, Object> newRefund = Moip.API.refunds().refundOrder(refundMoipAccount, "order_id", setup);
 ```
