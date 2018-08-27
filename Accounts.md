@@ -163,6 +163,10 @@ Map<String, Object> hasAccount = Moip.API.accounts().create(body, setup);
 ```
 
 ### Get account
+| authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
 
 To get the details of an account, you just need to pass the ID of the account. It's important to remember that the **Authorization** used must be the authorization of the account being checked.
 ```java
