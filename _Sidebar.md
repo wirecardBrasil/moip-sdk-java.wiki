@@ -1,3 +1,7 @@
-- [Customers](https://github.com/moip/moip-sdk-java/wiki/Customers)
-- [Orders](https://github.com/moip/moip-sdk-java/wiki/Orders)
-- [Payments](https://github.com/moip/moip-sdk-java/wiki/Payments)
+- [Installing](https://github.com/moip/moip-sdk-java/wiki)
+- API Reference
+    - [Customers](https://github.com/moip/moip-sdk-java/wiki/Customers)
+    - [Orders](https://github.com/moip/moip-sdk-java/wiki/Orders)
+    - [Payments](https://github.com/moip/moip-sdk-java/wiki/Payments)
+    - [Refunds](https://github.com/moip/moip-sdk-java/wiki/Refunds)
+    - [Notifications & Webhooks](https://github.com/moip/moip-sdk-java/wiki/Notifications)
