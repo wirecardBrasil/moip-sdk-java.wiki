@@ -23,9 +23,9 @@
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> hasAccount = Moip.API.accounts().checkExistence("ARGUMENT", setup);
+Map<String, Object> hasAccount = Moip.API.accounts().checkExistence("email=name.surname@email.com.br", setup);
 ```
-> The search argument can be a tax document number (with punctuation) or an e-mail.
+> The search argument can be a tax document number (with punctuation) or an e-mail. Exemple: `cpf=123.123.123-99`, `cnpj=36.933.105/0001-40` or `email=myemail@email.com.br`.
 
 | response | account |
 | :---: | :---: |
