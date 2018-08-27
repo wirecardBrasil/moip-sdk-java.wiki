@@ -1,5 +1,5 @@
 ## Introduction
-Do you want to know what's happening with your business and be notified when an order is created, when a payment is authorized or canceled or when other things happen in your account? So, this page may help you! 🙌📢
+It's the best way to sync status from Moip with your system. Do you want to know what's happening with your business and be notified when an order is created, when a payment is authorized or canceled or when other things happen in your account? So, this page may help you! 🙌📢
 
 ## Notification Preference
 ### Dependencies
@@ -22,10 +22,11 @@ events.add("ORDER.*");
 events.add("PAYMENT.AUTHORIZED");
 events.add("PAYMENT.CANCELLED");
 
-Map<String, Object> body = new HashMap<>();
-body.put("events", events);
-body.put("target", "https://my.site.com/test/receive_notifications");
-body.put("media", "WEBHOOK");
+Map<String, Object> body = payloadFactory(
+    value("events", events),
+    value("target", "https://my.site.com/test/receive_notifications"),
+    value("media", "WEBHOOK")
+);
 
 Map<String, Object> newPreference = Moip.API.notificationPreferences().create(body, setup);
 ```
