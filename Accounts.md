@@ -23,9 +23,9 @@
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> hasAccount = Moip.API.accounts().checkExistence("email=name.surname@email.com.br", setup);
+Map<String, Object> hasAccount = Moip.API.accounts().checkExistence("user@email.com.br", setup);
 ```
-> The search argument can be a tax document number (with punctuation) or an e-mail. Exemple: `cpf=123.123.123-99`, `cnpj=36.933.105/0001-40` or `email=myemail@email.com.br`.
+> The search argument can be a tax document number (with punctuation) or an e-mail. Exemple: `123.123.123-99`, `36.933.105/0001-40` or `myemail@email.com.br`.
 
 | response | account |
 | :---: | :---: |
@@ -97,46 +97,52 @@ Map<String, Object> hasAccount = Moip.API.accounts().create(body, setup);
 #### Company account
 To create a company account you have to create the same structure of the previous example and add the **company** object in the request body.
 ```java
-Map<String, Object> taxDocument = new HashMap<>();
-taxDocument.put("type", "CNPJ");
-taxDocument.put("number", "25.789.340/0001-74");
+Map<String, Object> taxDocument = payloadFactory(
+    value("type", "CNPJ"),
+    value("number", "25.789.340/0001-74")
+);
 
-Map<String, Object> mainActivity = new HashMap<>();
-mainActivity.put("cnae", "82.91-1/00");
-mainActivity.put("description", "Description of main activity");
+Map<String, Object> mainActivity = payloadFactory(
+    value("cnae", "82.91-1/00"),
+    value("description", "Description of main activity")
+);
 
-Map<String, Object> phone = new HashMap<>();
-phone.put("countryCode", "55");
-phone.put("areaCode", "11");
-phone.put("number", "56784321");
+Map<String, Object> phone = new payloadFactory(
+    value("countryCode", "55"),
+    value("areaCode", "11"),
+    value("number", "56784321")
+);
 
-Map<String, Object> address = new HashMap<>();
-address.put("street", "Av. Company");
-address.put("streetNumber", "123");
-address.put("complement", "Address complement");
-address.put("district", "The District");
-address.put("city", "New City");
-address.put("state", "SP");
-address.put("country", "BRA");
-address.put("zipCode", "43210-01");
+Map<String, Object> address = payloadFactory(
+    value("street", "Av. Company"),
+    value("streetNumber", "123"),
+    value("complement", "Address complement"),
+    value("district", "The District"),
+    value("city", "New City"),
+    value("state", "SP"),
+    value("country", "BRA"),
+    value("zipCode", "43210-01")
+);
 
-Map<String, Object> company = new HashMap<>();
-company.put("name", "Name INC.");
-company.put("businessName", "Business Name");
-company.put("openingDate", "2018-08-21");
-company.put("taxDocument", taxDocument);
-company.put("mainActivity", mainActivity);
-company.put("phone", phone);
-company.put("address", address);
+Map<String, Object> company = payloadFactory(
+    value("name", "Name INC."),
+    value("businessName", "Business Name"),
+    value("openingDate", "2018-08-21"),
+    value("taxDocument", taxDocument),
+    value("mainActivity", mainActivity),
+    value("phone", phone),
+    value("address", address)
+);
 ```
 
 So, the request body should be:
 ```java
-Map<String, Object> body = new HashMap<>();
-body.put("email", email);
-body.put("person", person);
-body.put("company", company);
-body.put("type", "MERCHANT");
+Map<String, Object> body = payloadFactory(
+    value("email", email),
+    value("person", person),
+    value("company", company),
+    value("type", "MERCHANT")
+);
 
 Map<String, Object> hasAccount = Moip.API.accounts().create(body, setup);
 ```
