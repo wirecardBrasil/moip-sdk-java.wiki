@@ -1,1 +1,1 @@
-[Customers](https://github.com/moip/moip-sdk-java/wiki/Customers)
+[Customers](#Customers)
