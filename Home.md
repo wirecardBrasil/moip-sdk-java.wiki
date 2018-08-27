@@ -23,14 +23,8 @@ The **Moip Java SDK** is a simple and fast way to integrate your application wit
 compile group: 'br.com.moip', name: 'sdk-java', version: 'x.y.z'
 ```
 
-### Another installation methods
+### Other installation methods
 https://mvnrepository.com/artifact/br.com.moip/sdk-java
 
-## How it works?
-`TO DO`
-
-## Questions
-`TO DO`
-
-## Sugestions
-`TO DO`
+## Questions or Suggestions
+If you have any questions regarding the usage of this SDK or any suggestion to make, please e-mail us at integracao@moip.com.br or join us on [Slack](https://slackin-cqtchmfquq.now.sh/).
