@@ -45,7 +45,6 @@ Map<String, Object> creditCard = payloadFactory(
     value("cvc", 123),
     value("expirationMonth", 12),
     value("expirationYear", 24),
-    value("store", false),
     value("holder", holder)
 );
 
