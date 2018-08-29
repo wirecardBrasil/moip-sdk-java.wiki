@@ -83,7 +83,7 @@ Map<String, Object> multiorder = payloadFactory(
 
 Map<String, Object> responseCreation = Moip.API.multiorders().create(multiorder, setup);
 ```
-
+***
 ### Get multiorder
 
 | Authorization | able |
