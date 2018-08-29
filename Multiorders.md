@@ -92,5 +92,5 @@ Map<String, Object> responseCreation = Moip.API.multiorders().create(multiorder,
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> responseGet = Moip.API.multiorders().get("order_id", setup);
+Map<String, Object> responseGet = Moip.API.multiorders().get("multiorder_id", setup);
 ```
