@@ -10,7 +10,6 @@
 
 * [Create multiorder](#create-multiorder)
 * [Get multiorder](#get-multiorder)
-* [List multiorder](#list-multiorder)
 </details>
 
 ### Create multiorder
@@ -81,4 +80,17 @@ Map<String, Object> multiorder = payloadFactory(
     value("ownId", "multiorder_own_id")
     value("orders", orders)
 );
+
+Map<String, Object> responseCreation = Moip.API.multiorders().create(multiorder, setup);
+```
+
+### Get multiorder
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
+```java
+Map<String, Object> responseGet = Moip.API.multiorders().get("order_id", setup);
 ```
