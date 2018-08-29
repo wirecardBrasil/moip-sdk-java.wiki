@@ -52,7 +52,6 @@ Map<String, Object> creditCard = payloadFactory(
     value("cvc", 123),
     value("expirationMonth", 12),
     value("expirationYear", 24),
-    value("store", false),
     value("holder", holder)
 );
 
@@ -71,7 +70,7 @@ Map<String, Object> newPay = Moip.API.payments().pay(payment, "order_id", setup)
 ```
 
 #### Pay with credit card hash
-The **Credit Card Hash** is...
+The **Credit Card Hash** is an encrypted version of the credit card. This encryption must occur on the front-end using our [Javascript Encryption SDK](https://github.com/moip/moip-sdk-js).
 
 ```java
 Map<String, Object> taxDocument = payloadFactory(
@@ -94,7 +93,6 @@ Map<String, Object> holder = payloadFactory(
 
 Map<String, Object> creditCard = payloadFactory(
     value("hash", "CREDIT_CARD_HASH"),
-    value("store", false),
     value("holder", holder)
 );
 
