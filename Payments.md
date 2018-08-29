@@ -28,7 +28,6 @@ The **payment** is a financial transaction that occurs between the _customer_ an
 | OAuth | ✅ |
 
 #### Pay with credit card
-⚠️ 🚩
 ```java
 Map<String, Object> taxDocument = payloadFactory(
     value("type", "CPF"),
