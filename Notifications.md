@@ -3,7 +3,10 @@ It's the best way to sync status from Moip with your system. Do you want to know
 
 ## Notification Preference
 ### Dependencies
-`TO DO`
+```java
+import static br.com.moip.helpers.PayloadFactory.payloadFactory;
+import static br.com.moip.helpers.PayloadFactory.value;
+```
 
 ### Features
 <details>
