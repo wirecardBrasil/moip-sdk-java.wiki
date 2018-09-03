@@ -15,7 +15,7 @@
 | Authorization | able |
 | :---: | :---: |
 | Basic Auth | ✅ |
-| OAuth |  |
+| OAuth | 🚫  |
 
 ```java
 release("escrow_id", setup);
