@@ -23,7 +23,7 @@ Map<String, Object> responseRelease = Moip.API.escrows().release("escrow_id", se
 
 ### Creating a payment with escrow
 
-To create a payment using escrow, use the Payments resource and include the following object:
+To create a payment using escrow, use the **Payments** resource and include the following object:
 
 ```json
 "escrow":{
@@ -31,7 +31,7 @@ To create a payment using escrow, use the Payments resource and include the foll
 }
 ```
 
-Example: 
+Example of a payment with escrow using the credit card hash:  
 
 ```java
 Map<String, Object> taxDocument = payloadFactory(
