@@ -15,6 +15,8 @@ import static br.com.moip.helpers.PayloadFactory.value;
 * [Get multiorder](#get-multiorder)
 </details>
 
+***
+
 ### Create multiorder
 
 | Authorization | able |
