@@ -14,9 +14,9 @@
 
 | Authorization | able |
 | :---: | :---: |
-| Basic Auth | ✅ |
-| OAuth | 🚫  |
+| Basic Auth | 🚫 |
+| OAuth | ✅ |
 
 ```java
-release("escrow_id", setup);
+Map<String, Object> responseRelease = Moip.API.escrows().release("escrow_id", setup);
 ``` 
