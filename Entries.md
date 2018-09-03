@@ -9,6 +9,8 @@
 * [List entries](#list-entries)
 </details>
 
+***
+
 ### Get entry
 
 | Authorization | able |
