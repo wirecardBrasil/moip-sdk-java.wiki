@@ -22,6 +22,8 @@ import static br.com.moip.helpers.PayloadFactory.value;
 * [Get multipayment](#get-multipayment)
 </details>
 
+***
+
 ### Create multipayment
 
 | Authorization | able |
