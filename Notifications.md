@@ -11,12 +11,12 @@ import static br.com.moip.helpers.PayloadFactory.value;
 <details>
     <summary>Index</summary>
 
-* [Notification Preferences](#)
+* [Notification Preferences](#create-notification-preference)
     * [Create notification preference](#create-notification-preference)
     * [Get notification preference](#get-notification-preference)
     * [List notification preferences](#list-notification-preferences)
     * [Remove notification preference](#remove-notification-preference)
-* [Webhooks](#webhooks)
+* [Webhooks](#get-webhook)
     * [Get webhook](#get-webhook)
     * [List webhooks](#list-webhooks)
 </details>
@@ -60,18 +60,9 @@ List<Map<String, Object>> listResponse = Moip.API.notificationPreferences().list
 Map<String, Object> response = Moip.API.notificationPreferences().remove("notification_preference_id", setup);
 ```
 
-## Webhooks
-### Dependencies
-`TO DO`
+***
 
-### Features
-<details>
-    <summary>Index</summary>
-
-
-</details>
-
-#### Get webhook
+### Get webhook
 > You should send the ID of the resource that you want to check (order, payment, refund, etc).
 ```java
 Map<String, Object> response = Moip.API.webhooks().get("resource_id", setup);
@@ -79,7 +70,7 @@ Map<String, Object> response = Moip.API.webhooks().get("resource_id", setup);
 
 ***
 
-#### List webhooks
+### List webhooks
 ```java
 Map<String, Object> response = Moip.API.webhooks().list(setup);
 ```
