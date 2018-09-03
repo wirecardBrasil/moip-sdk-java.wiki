@@ -24,6 +24,12 @@ import static br.com.moip.helpers.PayloadFactory.value;
 ***
 
 ### Create notification preference
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
 ```java
 List events = new ArrayList();
 events.add("ORDER.*");
@@ -42,6 +48,12 @@ Map<String, Object> newPreference = Moip.API.notificationPreferences().create(bo
 ***
 
 ### Get notification preference
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
 ```java
 Map<String, Object> getResponse = Moip.API.notificationPreferences().get("notification_preference_id", setup);
 ```
@@ -49,6 +61,12 @@ Map<String, Object> getResponse = Moip.API.notificationPreferences().get("notifi
 ***
 
 ### List notification preferences
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
 ```java
 List<Map<String, Object>> listResponse = Moip.API.notificationPreferences().list(setup);
 ```
@@ -56,6 +74,12 @@ List<Map<String, Object>> listResponse = Moip.API.notificationPreferences().list
 ***
 
 ### Remove notification preference
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
 ```java
 Map<String, Object> response = Moip.API.notificationPreferences().remove("notification_preference_id", setup);
 ```
@@ -63,6 +87,12 @@ Map<String, Object> response = Moip.API.notificationPreferences().remove("notifi
 ***
 
 ### Get webhook
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
 > You should send the ID of the resource that you want to check (order, payment, refund, etc).
 ```java
 Map<String, Object> response = Moip.API.webhooks().get("resource_id", setup);
@@ -71,6 +101,12 @@ Map<String, Object> response = Moip.API.webhooks().get("resource_id", setup);
 ***
 
 ### List webhooks
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
 ```java
 Map<String, Object> response = Moip.API.webhooks().list(setup);
 ```
