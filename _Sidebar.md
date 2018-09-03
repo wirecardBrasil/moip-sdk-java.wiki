@@ -3,6 +3,7 @@
     - [Customers](https://github.com/moip/moip-sdk-java/wiki/Customers)
     - [Orders](https://github.com/moip/moip-sdk-java/wiki/Orders)
     - [Payments](https://github.com/moip/moip-sdk-java/wiki/Payments)
+    - [Escrow](https://github.com/moip/moip-sdk-java/wiki/Escrow)
     - [Refunds](https://github.com/moip/moip-sdk-java/wiki/Refunds)
     - [Notifications & Webhooks](https://github.com/moip/moip-sdk-java/wiki/Notifications)
     - [Multiorders](https://github.com/moip/moip-sdk-java/wiki/Multiorders)
