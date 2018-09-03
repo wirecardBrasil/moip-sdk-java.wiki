@@ -2,7 +2,10 @@
 The **payment** is a financial transaction that occurs between the _customer_ and the _receiver_ (it means, probably you).
 
 ## Dependencies
-`TO DO`
+```java
+import static br.com.moip.helpers.PayloadFactory.payloadFactory;
+import static br.com.moip.helpers.PayloadFactory.value;
+```
 
 ## Features
 <details>
