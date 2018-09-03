@@ -24,6 +24,8 @@ import static br.com.moip.helpers.PayloadFactory.value;
 * [List refund of a order](#list-refund-of-a-order)
 </details>
 
+***
+
 ### Refund payment
 
 | Authorization | able |
