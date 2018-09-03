@@ -8,7 +8,7 @@
     - [Multiorders](https://github.com/moip/moip-sdk-java/wiki/Multiorders)
     - [Multipayments](https://github.com/moip/moip-sdk-java/wiki/Multipayments)
     - [Bank Accounts](https://github.com/moip/moip-sdk-java/wiki/Bank-Accounts) 
-    - Balances
-    - Entries
-    - Transfers
-    - Reconciliations
+    - [Balances](https://github.com/moip/moip-sdk-java/wiki/Balances)
+    - [Entries](https://github.com/moip/moip-sdk-java/wiki/Entries)
+    - [Transfers](https://github.com/moip/moip-sdk-java/wiki/Transfers)
+    - [Reconciliations](https://github.com/moip/moip-sdk-java/wiki/Reconciliations)
