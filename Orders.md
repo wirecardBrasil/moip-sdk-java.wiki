@@ -17,6 +17,8 @@ import static br.com.moip.helpers.PayloadFactory.value;
 * [List order' payments](#list-order-payments)
 </details>
 
+***
+
 ### Create order
 
 | Authorization | able |
