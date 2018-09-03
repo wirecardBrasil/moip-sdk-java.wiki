@@ -11,10 +11,14 @@ import static br.com.moip.helpers.PayloadFactory.value;
 <details>
     <summary>Index</summary>
 
-* [Create notification preference](#create-notification-preference)
-* [Get notification preference](#get-notification-preference)
-* [List notification preferences](#list-notification-preferences)
-* [Remove notification preference](#remove-notification-preference)
+* [Notification Preferences](#)
+    * [Create notification preference](#create-notification-preference)
+    * [Get notification preference](#get-notification-preference)
+    * [List notification preferences](#list-notification-preferences)
+    * [Remove notification preference](#remove-notification-preference)
+* [Webhooks](#webhooks)
+    * [Get webhook](#get-webhook)
+    * [List webhooks](#list-webhooks)
 </details>
 
 ***
@@ -64,8 +68,7 @@ Map<String, Object> response = Moip.API.notificationPreferences().remove("notifi
 <details>
     <summary>Index</summary>
 
-* [Get webhook](#get-webhook)
-* [List webhooks](#list-webhooks)
+
 </details>
 
 #### Get webhook
