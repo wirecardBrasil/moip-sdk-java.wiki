@@ -23,6 +23,8 @@ import static br.com.moip.helpers.PayloadFactory.value;
 * [Authorize payment in Sandbox](#authorize-payment-in-sandbox)
 </details>
 
+***
+
 ### Create payment
 
 | Authorization | able |
