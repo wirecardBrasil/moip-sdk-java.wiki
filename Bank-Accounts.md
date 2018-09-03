@@ -23,7 +23,27 @@
 | OAuth | ✅ |
 
 ```java
-//TODO
+Map<String, Object> taxDocument = payloadFactory(
+    value("type", "CPF"),
+    value("number", "33333333333")
+);
+
+Map<String, Object> holder = payloadFactory(
+    value("fullname", "Portador Teste Moip"),
+    value("taxDocument", taxDocument)
+);
+
+Map<String, Object> bankAccount = payloadFactory(
+    value("bankNumber", "237"),
+    value("agencyNumber", "12345"),
+    value("agencyCheckNumber", "8"),
+    value("accountNumber", "12345678"),
+    value("accountCheckNumber", "8"),
+    value("type", "CHECKING"),
+    value("holder", holder)
+);
+
+Map<String, Object> getResponse = Moip.API.accounts().createBankAccount(bankAccount, "moip_account_id", setup);
 ```
 
 *** 
@@ -77,5 +97,5 @@ Map<String, Object> getResponse = Moip.API.bankAccounts().update(bankAccount, "b
 
 ### List bank accounts
 ```java
-//TODO
+Map<String, Object> getResponse = Moip.API.accounts(). listBankAccounts("moip_account_id", setup);
 ```
