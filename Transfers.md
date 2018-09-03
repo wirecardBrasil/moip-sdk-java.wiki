@@ -17,6 +17,8 @@ import static br.com.moip.helpers.PayloadFactory.value;
 * [List transfers](#list-transfers)
 </details>
 
+***
+
 ### Create transfer
 
 | Authorization | able |
