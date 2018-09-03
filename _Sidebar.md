@@ -5,6 +5,7 @@
     - [Payments](https://github.com/moip/moip-sdk-java/wiki/Payments)
     - [Escrow](https://github.com/moip/moip-sdk-java/wiki/Escrow)
     - [Refunds](https://github.com/moip/moip-sdk-java/wiki/Refunds)
+    - [Accounts](https://github.com/moip/moip-sdk-java/wiki/Accounts)
     - [Notifications & Webhooks](https://github.com/moip/moip-sdk-java/wiki/Notifications)
     - [Multiorders](https://github.com/moip/moip-sdk-java/wiki/Multiorders)
     - [Multipayments](https://github.com/moip/moip-sdk-java/wiki/Multipayments)
