@@ -20,7 +20,7 @@
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> newCustomer = Moip.API.entries().get("entry_id", setup);
+Map<String, Object> entry = Moip.API.entries().get("entry_id", setup);
 ```
 
 ***
@@ -33,5 +33,5 @@ Map<String, Object> newCustomer = Moip.API.entries().get("entry_id", setup);
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> newCustomer = Moip.API.entries().list(setup);
+Map<String, Object> entries = Moip.API.entries().list(setup);
 ```
