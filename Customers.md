@@ -18,6 +18,8 @@ import static br.com.moip.helpers.PayloadFactory.value;
 * [List customers](#list-customers)
 </details>
 
+***
+
 ### Create customer
 
 | Authorization | able |
