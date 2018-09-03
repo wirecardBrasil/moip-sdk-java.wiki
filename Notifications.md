@@ -1,14 +1,13 @@
 ## Introduction
 It's the best way to sync status from Moip with your system. Do you want to know what's happening with your business and be notified when an order is created, when a payment is authorized or canceled or when other things happen in your account? So, this page may help you! 🙌📢
 
-## Notification Preference
-### Dependencies
+## Dependencies
 ```java
 import static br.com.moip.helpers.PayloadFactory.payloadFactory;
 import static br.com.moip.helpers.PayloadFactory.value;
 ```
 
-### Features
+## Features
 <details>
     <summary>Index</summary>
 
@@ -18,7 +17,9 @@ import static br.com.moip.helpers.PayloadFactory.value;
 * [Remove notification preference](#remove-notification-preference)
 </details>
 
-#### Create notification preference
+***
+
+### Create notification preference
 ```java
 List events = new ArrayList();
 events.add("ORDER.*");
@@ -36,21 +37,21 @@ Map<String, Object> newPreference = Moip.API.notificationPreferences().create(bo
 
 ***
 
-#### Get notification preference
+### Get notification preference
 ```java
 Map<String, Object> getResponse = Moip.API.notificationPreferences().get("notification_preference_id", setup);
 ```
 
 ***
 
-#### List notification preferences
+### List notification preferences
 ```java
 List<Map<String, Object>> listResponse = Moip.API.notificationPreferences().list(setup);
 ```
 
 ***
 
-#### Remove notification preference
+### Remove notification preference
 ```java
 Map<String, Object> response = Moip.API.notificationPreferences().remove("notification_preference_id", setup);
 ```
