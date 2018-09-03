@@ -2,7 +2,10 @@
 `TO DO`
 
 ## Dependencies
-`TO DO`
+```java
+import static br.com.moip.helpers.PayloadFactory.payloadFactory;
+import static br.com.moip.helpers.PayloadFactory.value;
+```
 
 ## Features
 <details>
