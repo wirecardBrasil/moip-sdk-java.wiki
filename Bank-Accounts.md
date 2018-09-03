@@ -67,6 +67,13 @@ Map<String, Object> getResponse = Moip.API.bankAccounts().get("bank_account_id",
 ***
 
 ### Delete bank account
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
+
 ```java
 Map<String, Object> getResponse = Moip.API.bankAccounts().delete("bank_account_id", setup);
 ```
@@ -74,6 +81,12 @@ Map<String, Object> getResponse = Moip.API.bankAccounts().delete("bank_account_i
 ***
 
 ### Update bank account
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
 ```java
 Map<String, Object> taxDocument = payloadFactory(
     value("type", "CPF"),
@@ -101,6 +114,12 @@ Map<String, Object> getResponse = Moip.API.bankAccounts().update(bankAccount, "b
 ***
 
 ### List bank accounts
+
+| Authorization | able |
+| :---: | :---: |
+| Basic Auth | ✅ |
+| OAuth | ✅ |
+
 ```java
 Map<String, Object> getResponse = Moip.API.accounts().listBankAccounts("moip_account_id", setup);
 ```
