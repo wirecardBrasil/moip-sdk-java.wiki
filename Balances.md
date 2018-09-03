@@ -1,9 +1,6 @@
 ## Introduction
 `TO DO`
 
-## Dependencies
-`TO DO`
-
 ## Features
 <details>
     <summary>Index</summary>
