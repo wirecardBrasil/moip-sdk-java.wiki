@@ -97,5 +97,5 @@ Map<String, Object> getResponse = Moip.API.bankAccounts().update(bankAccount, "b
 
 ### List bank accounts
 ```java
-Map<String, Object> getResponse = Moip.API.accounts(). listBankAccounts("moip_account_id", setup);
+Map<String, Object> getResponse = Moip.API.accounts().listBankAccounts("moip_account_id", setup);
 ```
