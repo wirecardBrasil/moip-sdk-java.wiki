@@ -2,7 +2,10 @@
 Here, on Moip, the **customer** is a service user or a buyer of your business.
 
 ## Dependencies
-`TO DO`
+```java
+import static br.com.moip.helpers.PayloadFactory.payloadFactory;
+import static br.com.moip.helpers.PayloadFactory.value;
+```
 
 ## Features
 <details>
