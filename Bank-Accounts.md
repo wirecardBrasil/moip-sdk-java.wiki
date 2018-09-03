@@ -18,6 +18,8 @@ import static br.com.moip.helpers.PayloadFactory.value;
 * [List bank accounts](#list-bank-accounts)
 </details>
 
+***
+
 ### Create bank account
 
 | Authorization | able |
