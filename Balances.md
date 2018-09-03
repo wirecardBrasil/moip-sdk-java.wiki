@@ -8,6 +8,8 @@
 * [Get balance](#get-balance)
 </details>
 
+***
+
 ### Get balance
 
 | Authorization | able |
