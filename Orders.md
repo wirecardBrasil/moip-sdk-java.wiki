@@ -2,7 +2,10 @@
 The **order** is the shop cart representation.
 
 ## Dependencies
-`TO DO`
+```java
+import static br.com.moip.helpers.PayloadFactory.payloadFactory;
+import static br.com.moip.helpers.PayloadFactory.value;
+```
 
 ## Features
 <details>
