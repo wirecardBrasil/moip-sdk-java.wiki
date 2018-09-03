@@ -11,4 +11,4 @@
     - [Balances](https://github.com/moip/moip-sdk-java/wiki/Balances)
     - [Entries](https://github.com/moip/moip-sdk-java/wiki/Entries)
     - [Transfers](https://github.com/moip/moip-sdk-java/wiki/Transfers)
-    - [Reconciliations](https://github.com/moip/moip-sdk-java/wiki/Reconciliations)
+
