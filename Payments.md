@@ -30,7 +30,7 @@ import static br.com.moip.helpers.PayloadFactory.value;
 | Authorization | able |
 | :---: | :---: |
 | Basic Auth | ✅ |
-| OAuth | ✅ |
+| OAuth (except if created with `escrow`) | ✅ |
 
 #### Pay with credit card
 ```java
