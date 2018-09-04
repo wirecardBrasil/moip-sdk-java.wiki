@@ -16,6 +16,8 @@
 * [Get account](#get-account)
 </details>
 
+***
+
 ### Check account existence
 | authorization | able |
 | :---: | :---: |
@@ -161,6 +163,8 @@ Map<String, Object> body = payloadFactory(
 
 Map<String, Object> hasAccount = Moip.API.accounts().create(body, setup);
 ```
+
+***
 
 ### Get account
 | authorization | able |
