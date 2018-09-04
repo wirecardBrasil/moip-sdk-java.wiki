@@ -21,6 +21,8 @@
 Map<String, Object> responseRelease = Moip.API.escrows().release("escrow_id", setup);
 ``` 
 
+***
+
 ### Creating a payment with escrow
 
 To create a payment using escrow, use the **Payments** resource and include the following object:
