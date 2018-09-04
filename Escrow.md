@@ -6,6 +6,7 @@
     <summary>Index</summary>
 
 * [Release escrow](#release-escrow)
+* [Creating a payment with escrow](#creating-a-payment-with-escrow)
 </details>
 
 ***
