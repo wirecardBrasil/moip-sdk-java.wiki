@@ -14,7 +14,7 @@
 
 | Authorization | able |
 | :---: | :---: |
-| Basic Auth | 🚫 |
+| Basic Auth | ❌ |
 | OAuth | ✅ |
 
 ```java
