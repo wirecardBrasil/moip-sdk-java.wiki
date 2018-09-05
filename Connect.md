@@ -22,30 +22,21 @@ import static br.com.moip.helpers.PayloadFactory.value;
 ### Ask for OAuth authorization
 
 ```java
-
+Map<String, Object> url = Moip.API.connect().buildUrl("client_id", "redirect_uri", "RECEIVE_FUNDS, MANAGE_ACCOUNT_INFO, TRANSFER_FUNDS", setup);
 ```
 
 ***
 
 ### Generate Access Token
 
-| authorization | able |
-| :---: | :---: |
-| Basic Auth | ✅ |
-| OAuth | ❌ |
-
 ```java
-
+Map<String, Object> response = Moip.API.connect().generateAccessToken("", setup);
 ```
 
 ***
 
 ### Refresh Access Token
-| authorization | able |
-| :---: | :---: |
-| Basic Auth | ❌ |
-| OAuth | ✅ |
 
 ```java
-
+Map<String, Object> response = Moip.API.connect().refreshAccessToken("", setup);
 ```
