@@ -6,7 +6,7 @@
     - [Escrow](https://github.com/moip/moip-sdk-java/wiki/Escrow) (Custódia)
     - [Refunds](https://github.com/moip/moip-sdk-java/wiki/Refunds)
     - [Accounts](https://github.com/moip/moip-sdk-java/wiki/Accounts)
-    - [Connect](https://github.com/moip/moip-sdk-java/wiki/Connect)
+        - [Connect](https://github.com/moip/moip-sdk-java/wiki/Connect)
     - [Notifications & Webhooks](https://github.com/moip/moip-sdk-java/wiki/Notifications)
     - [Multiorders](https://github.com/moip/moip-sdk-java/wiki/Multiorders)
     - [Multipayments](https://github.com/moip/moip-sdk-java/wiki/Multipayments)
