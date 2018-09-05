@@ -22,7 +22,11 @@ import static br.com.moip.helpers.PayloadFactory.value;
 ### Ask for OAuth authorization
 
 ```java
-Map<String, Object> url = Moip.API.connect().buildUrl("client_id", "redirect_uri", "RECEIVE_FUNDS, MANAGE_ACCOUNT_INFO, TRANSFER_FUNDS", setup);
+String[] scopes = {"TRANSFER_FUNDS", "RECEIVE_FUNDS"};
+
+String url = Moip.API.connect().buildUrl("APP-DVLJHW59IKOS", "http://www.exemplo.com.br/retorno", scopes, setup);
+
+System.out.println(url);
 ```
 
 ***
