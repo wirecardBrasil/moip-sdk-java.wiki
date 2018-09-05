@@ -204,7 +204,7 @@ Map<String, Object> newPreAuthorizedPayment = Moip.API.payments().pay(payment, "
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> newConvertion = Moip.API.payments().capturePreAuthorized("pre_authorized_payment_id", setup);
+Map<String, Object> capture = Moip.API.payments().capturePreAuthorized("payment_id", setup);
 ```
 
 ***
@@ -217,7 +217,7 @@ Map<String, Object> newConvertion = Moip.API.payments().capturePreAuthorized("pr
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> newCancel = Moip.API.payments().cancelPreAuthorized("pre_authorized_payment_id", setup);
+Map<String, Object> newCancel = Moip.API.payments().cancelPreAuthorized("payment_id", setup);
 ```
 
 ***
