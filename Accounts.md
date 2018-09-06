@@ -17,6 +17,7 @@ import static br.com.moip.helpers.PayloadFactory.value;
   * [Classical account](#classical-account)
   * [Classical account](#transparent-account)
 * [Get account](#get-account)
+* [Get public keys](#get-public-keys)
 </details>
 
 ***
@@ -178,4 +179,16 @@ Map<String, Object> hasAccount = Moip.API.accounts().create(body, setup);
 To get the details of an account, you just need to pass the ID of the account. It's important to remember that the **Authorization** used must be the authorization of the account being checked.
 ```java
 Map<String, Object> hasAccount = Moip.API.accounts().get("MPA-XXXXXXXXXXXX", setup);
+```
+
+***
+
+###Get public keys
+| authorization | able |
+| :---: | :---: |
+| Basic Auth | ❌ |
+| OAuth | ✅ |
+
+```java
+Map<String, Object> keys = Moip.API.accounts(). getKeys(setup);
 ```
