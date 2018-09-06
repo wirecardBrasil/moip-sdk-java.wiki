@@ -121,5 +121,5 @@ Map<String, Object> getResponse = Moip.API.bankAccounts().update(bankAccount, "b
 | OAuth | ✅ |
 
 ```java
-Map<String, Object> getResponse = Moip.API.accounts().listBankAccounts("moip_account_id", setup);
+List<Map<String, Object>> getResponse = Moip.API.accounts().listBankAccounts("moip_account_id", setup);
 ```
