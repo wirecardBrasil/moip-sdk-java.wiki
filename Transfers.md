@@ -66,7 +66,7 @@ Map<String, Object> newTransfer = Moip.API.transfers().create(transferObject, se
 
 | Authorization | able |
 | :---: | :---: |
-| Basic Auth | ✅ |
+| Basic Auth | ❌ |
 | OAuth | ✅ |
 
 ```java
