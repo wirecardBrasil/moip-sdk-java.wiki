@@ -166,7 +166,7 @@ Map<String, Object> newMultpay = Moip.API.multiorders().pay(multipayment, "multi
 ```
 ***
 
-### Create pre-authorized payment
+### Create pre-authorized multipayment
 
 | Authorization | able |
 | :---: | :---: |
@@ -215,7 +215,7 @@ Map<String, Object> newMultipay = Moip.API.multiorders().pay(multipayment, "mult
 
 ***
 
-### Capture pre-authorized payment
+### Capture pre-authorized multipayment
 
 | Authorization | able |
 | :---: | :---: |
@@ -228,7 +228,7 @@ Map<String, Object> newCapture = Moip.API.multipayments().capturePreAuthorized("
 
 ***
 
-### Cancel pre-authorized payment
+### Cancel pre-authorized multipayment
 
 | Authorization | able |
 | :---: | :---: |
