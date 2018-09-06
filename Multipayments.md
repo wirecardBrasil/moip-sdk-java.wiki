@@ -16,7 +16,7 @@ import static br.com.moip.helpers.PayloadFactory.value;
   * [Pay with credit card hash](#pay-with-credit-card-hash)
   * [Pay with boleto](#pay-with-boleto)
   * [Pay with online bank debit](#pay-with-online-bank-debit)
-* [Create pre-authorized multipayment](#create-pre-authorized-multipayment)
+  * [Create pre-authorized multipayment](#create-pre-authorized-multipayment)
 * [Capture pre-authorized multipayment](#capture-pre-authorized-multipayment)
 * [Cancel pre-authorized multipayment](#cancel-pre-authorized-multipayment)
 * [Get multipayment](#get-multipayment)
@@ -164,14 +164,8 @@ Map<String, Object> multipayment = payloadFactory(
 
 Map<String, Object> newMultpay = Moip.API.multiorders().pay(multipayment, "multiorder_id", setup);
 ```
-***
 
-### Create pre-authorized multipayment
-
-| Authorization | able |
-| :---: | :---: |
-| Basic Auth | ✅ |
-| OAuth | ✅ |
+#### Create pre-authorized multipayment
 
 ```java
 
